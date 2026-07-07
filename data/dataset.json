@@ -1,0 +1,1962 @@
+[
+  {
+    "id": "refund_01",
+    "category": "refund_request",
+    "subject": "Refund not received for order #48213",
+    "body": "Hi, I returned order #48213 three weeks ago, tracking shows it reached your warehouse on the 2nd. Still no refund of $89.99 on my card. This is my second email about this.",
+    "entities": [
+      "#48213",
+      "$89.99"
+    ],
+    "gold_tone": "apologetic",
+    "gold_reply": "I'm sorry for the delay and that you've had to chase this twice. I've confirmed order #48213 was received at our warehouse and have processed your $89.99 refund today; it should reach your card in 3-5 business days. I've also flagged your account so this doesn't recur.",
+    "provenance": "hand"
+  },
+  {
+    "id": "refund_02",
+    "category": "refund_request",
+    "subject": "Wrong size, want to return",
+    "body": "I ordered a medium jacket (order #55102) but received a small. I'd like a refund of $124.50 rather than an exchange. What's the process?",
+    "entities": [
+      "#55102",
+      "$124.50"
+    ],
+    "gold_tone": "apologetic",
+    "gold_reply": "Sorry about the sizing mix-up on order #55102. I've emailed you a prepaid return label; once the small jacket is scanned by the carrier we'll issue your full $124.50 refund without waiting for warehouse receipt. No exchange needed since you prefer the refund.",
+    "provenance": "hand"
+  },
+  {
+    "id": "refund_03",
+    "category": "refund_request",
+    "subject": "Event cancelled, refund for 3 tickets",
+    "body": "The concert on March 14 was cancelled by the organizer. I bought 3 tickets totaling $210 (confirmation TKT-9981). When do I get my money back?",
+    "entities": [
+      "TKT-9981",
+      "$210",
+      "March 14"
+    ],
+    "gold_tone": "informative",
+    "gold_reply": "Since the March 14 event was cancelled by the organizer, your refund is automatic, no action needed. The full $210 for the 3 tickets under confirmation TKT-9981 will be returned to your original payment method within 7-10 business days. You'll get an email the moment it's issued.",
+    "provenance": "hand"
+  },
+  {
+    "id": "refund_04",
+    "category": "refund_request",
+    "subject": "Partial refund promised, not received",
+    "body": "Your agent Priya promised me a 30% partial refund on order #61777 two weeks ago because the item arrived scratched. Nothing has arrived. Order total was $60.",
+    "entities": [
+      "#61777",
+      "30%",
+      "$60"
+    ],
+    "gold_tone": "apologetic",
+    "gold_reply": "You're right, and I'm sorry the 30% partial refund Priya promised on order #61777 slipped through. I've issued the $18 (30% of $60) refund right now and you'll see it within 3-5 business days. Thanks for your patience on the scratched item.",
+    "provenance": "hand"
+  },
+  {
+    "id": "billing_01",
+    "category": "billing_issue",
+    "subject": "Charged twice this month",
+    "body": "I see two charges of $29 this month for my subscription (account jane.doe@example.com). I expected one. Please check and refund the duplicate.",
+    "entities": [
+      "$29",
+      "jane.doe@example.com"
+    ],
+    "gold_tone": "apologetic",
+    "gold_reply": "Thanks for flagging this. I checked jane.doe@example.com and you were indeed charged $29 twice this month due to a processing error on our side. I've refunded the duplicate; it should appear on your statement within 5-7 business days. Apologies for the hassle.",
+    "provenance": "hand"
+  },
+  {
+    "id": "billing_02",
+    "category": "billing_issue",
+    "subject": "Why did my plan price go up?",
+    "body": "My invoice jumped from $49 to $64 this month with no notice. Account ID 88231. Did prices change or is this a mistake?",
+    "entities": [
+      "$49",
+      "$64",
+      "88231"
+    ],
+    "gold_tone": "informative",
+    "gold_reply": "Good question. Account 88231 moved from a promotional rate of $49 to the standard $64 rate when the 12-month promo period ended, which should have been flagged more clearly, and I apologize that it wasn't. If you'd like, I can apply a loyalty discount that brings you closer to your old rate; just say the word.",
+    "provenance": "hand"
+  },
+  {
+    "id": "billing_03",
+    "category": "billing_issue",
+    "subject": "Need invoice with GST number",
+    "body": "Our finance team needs the January invoice reissued with our GST number 29ABCDE1234F1Z5 on it. Account: acme-corp.",
+    "entities": [
+      "29ABCDE1234F1Z5",
+      "acme-corp",
+      "January"
+    ],
+    "gold_tone": "neutral",
+    "gold_reply": "Done. I've reissued the January invoice for the acme-corp account with GST number 29ABCDE1234F1Z5 included, and emailed it to your billing contact. Let me know if finance needs any other months updated the same way.",
+    "provenance": "hand"
+  },
+  {
+    "id": "billing_04",
+    "category": "billing_issue",
+    "subject": "Card declined but service cut off same day",
+    "body": "My card expired and payment failed, fair enough, but you cut access the same day. We're mid-project. Account 77410. Can I get a grace period to update the card?",
+    "entities": [
+      "77410"
+    ],
+    "gold_tone": "apologetic",
+    "gold_reply": "Sorry, cutting access the same day is harsher than it should be mid-project. I've restored access on account 77410 for a 7-day grace period so your team isn't blocked; just update the card from Billing Settings whenever you get a moment and everything continues uninterrupted.",
+    "provenance": "hand"
+  },
+  {
+    "id": "feature_01",
+    "category": "feature_question",
+    "subject": "Shared inbox for a team of 10?",
+    "body": "We're a support team of 10 evaluating your Pro plan. Can all 10 of us see and reply to the same customer emails? Any limit on shared inboxes per account?",
+    "entities": [
+      "Pro plan",
+      "10"
+    ],
+    "gold_tone": "informative",
+    "gold_reply": "Yes, the Pro plan fully supports this: all 10 teammates can view and reply from the same shared inbox, and there's no cap on how many shared inboxes you create, so you can also split by department later. Happy to set up a quick walkthrough if useful.",
+    "provenance": "hand"
+  },
+  {
+    "id": "feature_02",
+    "category": "feature_question",
+    "subject": "API rate limits?",
+    "body": "Building an integration. What are the API rate limits on the Business plan, and do you support webhooks for new-ticket events?",
+    "entities": [
+      "Business plan"
+    ],
+    "gold_tone": "informative",
+    "gold_reply": "On the Business plan the API allows 600 requests per minute per workspace, and yes, webhooks are supported, including a new-ticket event you can subscribe to. The webhook payload includes the full ticket object so you usually won't need a follow-up API call.",
+    "provenance": "hand"
+  },
+  {
+    "id": "feature_03",
+    "category": "feature_question",
+    "subject": "Data residency in EU?",
+    "body": "Our legal team requires all customer data stored in the EU. Do you offer EU data residency, and on which plan?",
+    "entities": [
+      "EU"
+    ],
+    "gold_tone": "informative",
+    "gold_reply": "Yes, EU data residency is available: on our Enterprise plan you can choose Frankfurt as your storage region at workspace creation, and all customer data, including attachments and backups, stays within the EU. I can loop in a solutions engineer to walk your legal team through the specifics.",
+    "provenance": "hand"
+  },
+  {
+    "id": "feature_04",
+    "category": "feature_question",
+    "subject": "Export before deciding",
+    "body": "Before we commit, can we export all our data (tickets, contacts, notes) if we later decide to leave? What format?",
+    "entities": [],
+    "gold_tone": "informative",
+    "gold_reply": "Absolutely, there's no lock-in: you can export tickets, contacts, and notes at any time from Settings, and the export arrives as CSV plus a JSON archive for full fidelity. Admins can trigger it self-serve, no need to contact support.",
+    "provenance": "hand"
+  },
+  {
+    "id": "complaint_01",
+    "category": "complaint",
+    "subject": "4 days, no reply on a broken integration",
+    "body": "I've waited 4 days on a ticket about our broken Slack integration. We're on the Business plan. Fix this today or we start evaluating alternatives.",
+    "entities": [
+      "4 days",
+      "Business plan",
+      "Slack"
+    ],
+    "gold_tone": "apologetic",
+    "gold_reply": "A 4-day wait on the Business plan is well below what you should expect from us, and I'm sorry. I've escalated your Slack integration ticket to the senior on-call engineer just now; you'll hear back within the hour with a fix or a concrete timeline. I understand the frustration and want to make this right.",
+    "provenance": "hand"
+  },
+  {
+    "id": "complaint_02",
+    "category": "complaint",
+    "subject": "Agent was rude on the phone",
+    "body": "Your phone agent this morning talked over me repeatedly and hung up while I was mid-sentence. Reference call ID C-3341. I expect better.",
+    "entities": [
+      "C-3341"
+    ],
+    "gold_tone": "apologetic",
+    "gold_reply": "That's not acceptable, and I'm sorry it happened. I've pulled call C-3341 and flagged it to the support lead for review with the agent involved. Separately, I'd like to resolve whatever you originally called about personally; reply here and I'll take it end to end.",
+    "provenance": "hand"
+  },
+  {
+    "id": "complaint_03",
+    "category": "complaint",
+    "subject": "Third outage this month",
+    "body": "Your service has gone down 3 times this month, each during our peak hours. We pay $500/month. What is being done, concretely?",
+    "entities": [
+      "3 times",
+      "$500"
+    ],
+    "gold_tone": "apologetic",
+    "gold_reply": "Three outages in a month is not the reliability you're paying $500/month for, and I won't pretend otherwise. Concretely: the root cause of all three was a database failover bug, a fix shipped yesterday, and a post-mortem with the full timeline is being sent to affected customers this week. I've also applied a service credit to your next invoice.",
+    "provenance": "hand"
+  },
+  {
+    "id": "complaint_04",
+    "category": "complaint",
+    "subject": "Feature removed without warning",
+    "body": "The bulk-edit feature disappeared in yesterday's update. Our workflow depends on it. Why was it removed with zero notice?",
+    "entities": [
+      "bulk-edit"
+    ],
+    "gold_tone": "apologetic",
+    "gold_reply": "You're right to be frustrated; removing bulk-edit without notice was a mistake in how we rolled out yesterday's update. The feature is returning within two weeks in a revised form, and I've asked the product team to enable the legacy version on your workspace in the meantime so your workflow isn't blocked.",
+    "provenance": "hand"
+  },
+  {
+    "id": "praise_01",
+    "category": "praise",
+    "subject": "Just wanted to say thanks",
+    "body": "Your team helped us migrate 5,000 tickets over the weekend without a single hiccup. Really impressed, wanted someone to know.",
+    "entities": [
+      "5,000 tickets"
+    ],
+    "gold_tone": "enthusiastic",
+    "gold_reply": "Thank you so much for taking the time to write this, it genuinely made our day. I'll pass it along to the migration team who worked the weekend on your 5,000 tickets; they'll be thrilled it landed smoothly. Anything comes up, we're right here.",
+    "provenance": "hand"
+  },
+  {
+    "id": "praise_02",
+    "category": "praise",
+    "subject": "Sarah deserves a raise",
+    "body": "Sarah from your support team stayed on a call with us for 2 hours untangling our DNS mess. Give that woman a raise.",
+    "entities": [
+      "Sarah",
+      "2 hours"
+    ],
+    "gold_tone": "enthusiastic",
+    "gold_reply": "This is wonderful to hear, thank you! I've forwarded your note to Sarah and her manager; a 2-hour DNS untangling is exactly the kind of above-and-beyond we love to see recognized. It will absolutely be part of her review.",
+    "provenance": "hand"
+  },
+  {
+    "id": "account_01",
+    "category": "account_change",
+    "subject": "Downgrade from Business to Starter",
+    "body": "We're a smaller team now. Please downgrade account 90112 from Business to Starter at the end of this billing cycle. Will we lose our data?",
+    "entities": [
+      "90112",
+      "Business",
+      "Starter"
+    ],
+    "gold_tone": "informative",
+    "gold_reply": "Done: account 90112 is scheduled to move from Business to Starter at the end of the current billing cycle, so you keep Business features until then. No data is lost in a downgrade; anything above Starter limits becomes read-only rather than deleted, so you can always upgrade later and pick up where you left off.",
+    "provenance": "hand"
+  },
+  {
+    "id": "account_02",
+    "category": "account_change",
+    "subject": "Cancel my subscription",
+    "body": "Please cancel my subscription effective immediately. Account raj.mehta@example.com. I no longer need the service, nothing's wrong.",
+    "entities": [
+      "raj.mehta@example.com"
+    ],
+    "gold_tone": "neutral",
+    "gold_reply": "All set: the subscription on raj.mehta@example.com is cancelled effective today, and you won't be billed again. Your data remains exportable for 90 days if you need anything. Thanks for having been with us, and you're welcome back anytime.",
+    "provenance": "hand"
+  },
+  {
+    "id": "account_03",
+    "category": "account_change",
+    "subject": "Transfer ownership to colleague",
+    "body": "I'm leaving the company. Please transfer ownership of workspace WS-4521 to my colleague dana@ourco.com before Friday.",
+    "entities": [
+      "WS-4521",
+      "dana@ourco.com",
+      "Friday"
+    ],
+    "gold_tone": "neutral",
+    "gold_reply": "I've initiated the ownership transfer of workspace WS-4521 to dana@ourco.com; Dana will get a confirmation email to accept, and once accepted the transfer is complete, comfortably before Friday. Best of luck in the new role.",
+    "provenance": "hand"
+  },
+  {
+    "id": "account_04",
+    "category": "account_change",
+    "subject": "Reactivate old account?",
+    "body": "We cancelled about 8 months ago (account: bluefin-media). Can we reactivate with our old data, or do we start from scratch?",
+    "entities": [
+      "bluefin-media",
+      "8 months"
+    ],
+    "gold_tone": "informative",
+    "gold_reply": "Good news: although 8 months is past our standard 90-day retention window, I checked and the bluefin-media archive is still restorable. I've queued the restore, so when you reactivate you'll have your historical tickets and contacts back rather than starting from scratch. Reactivation takes about an hour once you pick a plan.",
+    "provenance": "hand"
+  },
+  {
+    "id": "shipping_01",
+    "category": "shipping",
+    "subject": "Package stuck in transit 9 days",
+    "body": "Order #70455 has shown 'in transit' for 9 days with no movement. It was a birthday gift, which has now passed. Where is it?",
+    "entities": [
+      "#70455",
+      "9 days"
+    ],
+    "gold_tone": "apologetic",
+    "gold_reply": "I'm sorry, 9 days stuck in transit and a missed birthday is exactly what shouldn't happen. I've opened a trace with the carrier on order #70455, and in parallel I've shipped a replacement with express delivery at no charge. If the original turns up, keep it, and again, my apologies for the milestone we cost you.",
+    "provenance": "hand"
+  },
+  {
+    "id": "shipping_02",
+    "category": "shipping",
+    "subject": "Change delivery address",
+    "body": "Just ordered #70988 ten minutes ago but used my old address. New address: 42 Lake View Rd, Pune 411001. Can you update before it ships?",
+    "entities": [
+      "#70988",
+      "42 Lake View Rd, Pune 411001"
+    ],
+    "gold_tone": "neutral",
+    "gold_reply": "Caught it in time: order #70988 hadn't left the warehouse, so I've updated the delivery address to 42 Lake View Rd, Pune 411001. You'll see the corrected address on your shipping confirmation shortly.",
+    "provenance": "hand"
+  },
+  {
+    "id": "syn_feature__0_0",
+    "category": "feature_question",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "Data export before we commit",
+    "body": "Hi, Before signing up for the Starter plan, can we export all our data (tickets, contacts, notes) if we ever decide to leave? What format would it be in? Please sort this out.",
+    "entities": [
+      "Starter"
+    ],
+    "gold_reply": "Absolutely, there's no lock-in on the Starter plan: you can export tickets, contacts, and notes at any time from Settings, and the export arrives as CSV plus a JSON archive for full fidelity. Admins can trigger it self-serve, no need to contact support."
+  },
+  {
+    "id": "syn_feature__0_1",
+    "category": "feature_question",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "Data export before we commit",
+    "body": "Hello, Before signing up for the Business plan, can we export all our data (tickets, contacts, notes) if we ever decide to leave? What format would it be in? Please advise.",
+    "entities": [
+      "Business"
+    ],
+    "gold_reply": "Absolutely, there's no lock-in on the Business plan: you can export tickets, contacts, and notes at any time from Settings, and the export arrives as CSV plus a JSON archive for full fidelity. Admins can trigger it self-serve, no need to contact support."
+  },
+  {
+    "id": "syn_feature__0_2",
+    "category": "feature_question",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "Data export before we commit",
+    "body": "Team, Before signing up for the Pro plan, can we export all our data (tickets, contacts, notes) if we ever decide to leave? What format would it be in? Thanks.",
+    "entities": [
+      "Pro"
+    ],
+    "gold_reply": "Absolutely, there's no lock-in on the Pro plan: you can export tickets, contacts, and notes at any time from Settings, and the export arrives as CSV plus a JSON archive for full fidelity. Admins can trigger it self-serve, no need to contact support."
+  },
+  {
+    "id": "syn_feature__0_3",
+    "category": "feature_question",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "Data export before we commit",
+    "body": "Hi support, Before signing up for the Starter plan, can we export all our data (tickets, contacts, notes) if we ever decide to leave? What format would it be in? Thanks in advance.",
+    "entities": [
+      "Starter"
+    ],
+    "gold_reply": "Absolutely, there's no lock-in on the Starter plan: you can export tickets, contacts, and notes at any time from Settings, and the export arrives as CSV plus a JSON archive for full fidelity. Admins can trigger it self-serve, no need to contact support."
+  },
+  {
+    "id": "syn_feature__0_4",
+    "category": "feature_question",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "Data export before we commit",
+    "body": "Hi, Before signing up for the Starter plan, can we export all our data (tickets, contacts, notes) if we ever decide to leave? What format would it be in? Thanks.",
+    "entities": [
+      "Starter"
+    ],
+    "gold_reply": "Absolutely, there's no lock-in on the Starter plan: you can export tickets, contacts, and notes at any time from Settings, and the export arrives as CSV plus a JSON archive for full fidelity. Admins can trigger it self-serve, no need to contact support."
+  },
+  {
+    "id": "syn_feature__0_5",
+    "category": "feature_question",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "Data export before we commit",
+    "body": "Hello, Before signing up for the Pro plan, can we export all our data (tickets, contacts, notes) if we ever decide to leave? What format would it be in? Regards.",
+    "entities": [
+      "Pro"
+    ],
+    "gold_reply": "Absolutely, there's no lock-in on the Pro plan: you can export tickets, contacts, and notes at any time from Settings, and the export arrives as CSV plus a JSON archive for full fidelity. Admins can trigger it self-serve, no need to contact support."
+  },
+  {
+    "id": "syn_feature__0_6",
+    "category": "feature_question",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "Data export before we commit",
+    "body": "Hi support, Before signing up for the Starter plan, can we export all our data (tickets, contacts, notes) if we ever decide to leave? What format would it be in? Please advise.",
+    "entities": [
+      "Starter"
+    ],
+    "gold_reply": "Absolutely, there's no lock-in on the Starter plan: you can export tickets, contacts, and notes at any time from Settings, and the export arrives as CSV plus a JSON archive for full fidelity. Admins can trigger it self-serve, no need to contact support."
+  },
+  {
+    "id": "syn_feature__0_7",
+    "category": "feature_question",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "Data export before we commit",
+    "body": "Hello, Before signing up for the Enterprise plan, can we export all our data (tickets, contacts, notes) if we ever decide to leave? What format would it be in? Thanks in advance.",
+    "entities": [
+      "Enterprise"
+    ],
+    "gold_reply": "Absolutely, there's no lock-in on the Enterprise plan: you can export tickets, contacts, and notes at any time from Settings, and the export arrives as CSV plus a JSON archive for full fidelity. Admins can trigger it self-serve, no need to contact support."
+  },
+  {
+    "id": "syn_feature__1_0",
+    "category": "feature_question",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "API rate limits and webhooks",
+    "body": "Hello, We're building an integration on the Business plan. What are the API rate limits, and do you support webhooks for new-ticket events? Please sort this out.",
+    "entities": [
+      "Business",
+      "300 requests"
+    ],
+    "gold_reply": "On the Business plan the API allows 300 requests per minute per workspace, and yes, webhooks are supported, including a new-ticket event you can subscribe to. The webhook payload includes the full ticket object so you usually won't need a follow-up API call."
+  },
+  {
+    "id": "syn_feature__1_1",
+    "category": "feature_question",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "API rate limits and webhooks",
+    "body": "Hi team, We're building an integration on the Enterprise plan. What are the API rate limits, and do you support webhooks for new-ticket events? Please advise.",
+    "entities": [
+      "Enterprise",
+      "600 requests"
+    ],
+    "gold_reply": "On the Enterprise plan the API allows 600 requests per minute per workspace, and yes, webhooks are supported, including a new-ticket event you can subscribe to. The webhook payload includes the full ticket object so you usually won't need a follow-up API call."
+  },
+  {
+    "id": "syn_feature__1_2",
+    "category": "feature_question",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "API rate limits and webhooks",
+    "body": "Hi, We're building an integration on the Pro plan. What are the API rate limits, and do you support webhooks for new-ticket events? Thanks.",
+    "entities": [
+      "Pro",
+      "600 requests"
+    ],
+    "gold_reply": "On the Pro plan the API allows 600 requests per minute per workspace, and yes, webhooks are supported, including a new-ticket event you can subscribe to. The webhook payload includes the full ticket object so you usually won't need a follow-up API call."
+  },
+  {
+    "id": "syn_feature__1_3",
+    "category": "feature_question",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "API rate limits and webhooks",
+    "body": "Hi team, We're building an integration on the Enterprise plan. What are the API rate limits, and do you support webhooks for new-ticket events? Awaiting your reply.",
+    "entities": [
+      "Enterprise",
+      "300 requests"
+    ],
+    "gold_reply": "On the Enterprise plan the API allows 300 requests per minute per workspace, and yes, webhooks are supported, including a new-ticket event you can subscribe to. The webhook payload includes the full ticket object so you usually won't need a follow-up API call."
+  },
+  {
+    "id": "syn_feature__1_4",
+    "category": "feature_question",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "API rate limits and webhooks",
+    "body": "Team, We're building an integration on the Business plan. What are the API rate limits, and do you support webhooks for new-ticket events? Thanks in advance.",
+    "entities": [
+      "Business",
+      "300 requests"
+    ],
+    "gold_reply": "On the Business plan the API allows 300 requests per minute per workspace, and yes, webhooks are supported, including a new-ticket event you can subscribe to. The webhook payload includes the full ticket object so you usually won't need a follow-up API call."
+  },
+  {
+    "id": "syn_feature__1_5",
+    "category": "feature_question",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "API rate limits and webhooks",
+    "body": "Hi, We're building an integration on the Starter plan. What are the API rate limits, and do you support webhooks for new-ticket events? Regards.",
+    "entities": [
+      "Starter",
+      "600 requests"
+    ],
+    "gold_reply": "On the Starter plan the API allows 600 requests per minute per workspace, and yes, webhooks are supported, including a new-ticket event you can subscribe to. The webhook payload includes the full ticket object so you usually won't need a follow-up API call."
+  },
+  {
+    "id": "syn_feature__1_6",
+    "category": "feature_question",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "API rate limits and webhooks",
+    "body": "Hi support, We're building an integration on the Business plan. What are the API rate limits, and do you support webhooks for new-ticket events? Awaiting your reply.",
+    "entities": [
+      "Business",
+      "1200 requests"
+    ],
+    "gold_reply": "On the Business plan the API allows 1200 requests per minute per workspace, and yes, webhooks are supported, including a new-ticket event you can subscribe to. The webhook payload includes the full ticket object so you usually won't need a follow-up API call."
+  },
+  {
+    "id": "syn_feature__1_7",
+    "category": "feature_question",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "API rate limits and webhooks",
+    "body": "Hi, We're building an integration on the Pro plan. What are the API rate limits, and do you support webhooks for new-ticket events? Thanks.",
+    "entities": [
+      "Pro",
+      "1200 requests"
+    ],
+    "gold_reply": "On the Pro plan the API allows 1200 requests per minute per workspace, and yes, webhooks are supported, including a new-ticket event you can subscribe to. The webhook payload includes the full ticket object so you usually won't need a follow-up API call."
+  },
+  {
+    "id": "syn_account__2_0",
+    "category": "account_change",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "Downgrade to Pro",
+    "body": "Hi, We're a smaller team now. Please downgrade account 96673 from Enterprise to Pro at the end of this billing cycle. Will we lose our data? Please advise.",
+    "entities": [
+      "96673",
+      "Enterprise",
+      "Pro"
+    ],
+    "gold_reply": "Done: account 96673 is scheduled to move from Enterprise to Pro at the end of the current billing cycle, so you keep Enterprise features until then. No data is lost in a downgrade; anything above Pro limits becomes read-only rather than deleted, so you can always upgrade later and pick up where you left off."
+  },
+  {
+    "id": "syn_account__2_1",
+    "category": "account_change",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "Downgrade to Pro",
+    "body": "Hello there, We're a smaller team now. Please downgrade account 23238 from Enterprise to Pro at the end of this billing cycle. Will we lose our data? Please sort this out.",
+    "entities": [
+      "23238",
+      "Enterprise",
+      "Pro"
+    ],
+    "gold_reply": "Done: account 23238 is scheduled to move from Enterprise to Pro at the end of the current billing cycle, so you keep Enterprise features until then. No data is lost in a downgrade; anything above Pro limits becomes read-only rather than deleted, so you can always upgrade later and pick up where you left off."
+  },
+  {
+    "id": "syn_account__2_2",
+    "category": "account_change",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "Downgrade to Pro",
+    "body": "Hi team, We're a smaller team now. Please downgrade account 57819 from Enterprise to Pro at the end of this billing cycle. Will we lose our data? Please advise.",
+    "entities": [
+      "57819",
+      "Enterprise",
+      "Pro"
+    ],
+    "gold_reply": "Done: account 57819 is scheduled to move from Enterprise to Pro at the end of the current billing cycle, so you keep Enterprise features until then. No data is lost in a downgrade; anything above Pro limits becomes read-only rather than deleted, so you can always upgrade later and pick up where you left off."
+  },
+  {
+    "id": "syn_account__2_3",
+    "category": "account_change",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "Downgrade to Business",
+    "body": "Team, We're a smaller team now. Please downgrade account 97841 from Enterprise to Business at the end of this billing cycle. Will we lose our data? Please sort this out.",
+    "entities": [
+      "97841",
+      "Enterprise",
+      "Business"
+    ],
+    "gold_reply": "Done: account 97841 is scheduled to move from Enterprise to Business at the end of the current billing cycle, so you keep Enterprise features until then. No data is lost in a downgrade; anything above Business limits becomes read-only rather than deleted, so you can always upgrade later and pick up where you left off."
+  },
+  {
+    "id": "syn_account__2_4",
+    "category": "account_change",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "Downgrade to Pro",
+    "body": "Team, We're a smaller team now. Please downgrade account 19358 from Business to Pro at the end of this billing cycle. Will we lose our data? Please advise.",
+    "entities": [
+      "19358",
+      "Business",
+      "Pro"
+    ],
+    "gold_reply": "Done: account 19358 is scheduled to move from Business to Pro at the end of the current billing cycle, so you keep Business features until then. No data is lost in a downgrade; anything above Pro limits becomes read-only rather than deleted, so you can always upgrade later and pick up where you left off."
+  },
+  {
+    "id": "syn_account__2_5",
+    "category": "account_change",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "Downgrade to Pro",
+    "body": "Hi team, We're a smaller team now. Please downgrade account 31417 from Enterprise to Pro at the end of this billing cycle. Will we lose our data? Please sort this out.",
+    "entities": [
+      "31417",
+      "Enterprise",
+      "Pro"
+    ],
+    "gold_reply": "Done: account 31417 is scheduled to move from Enterprise to Pro at the end of the current billing cycle, so you keep Enterprise features until then. No data is lost in a downgrade; anything above Pro limits becomes read-only rather than deleted, so you can always upgrade later and pick up where you left off."
+  },
+  {
+    "id": "syn_account__2_6",
+    "category": "account_change",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "Downgrade to Pro",
+    "body": "Hi team, We're a smaller team now. Please downgrade account 83000 from Business to Pro at the end of this billing cycle. Will we lose our data? Thanks.",
+    "entities": [
+      "83000",
+      "Business",
+      "Pro"
+    ],
+    "gold_reply": "Done: account 83000 is scheduled to move from Business to Pro at the end of the current billing cycle, so you keep Business features until then. No data is lost in a downgrade; anything above Pro limits becomes read-only rather than deleted, so you can always upgrade later and pick up where you left off."
+  },
+  {
+    "id": "syn_account__2_7",
+    "category": "account_change",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "Downgrade to Starter",
+    "body": "Hello there, We're a smaller team now. Please downgrade account 40021 from Pro to Starter at the end of this billing cycle. Will we lose our data? Awaiting your reply.",
+    "entities": [
+      "40021",
+      "Pro",
+      "Starter"
+    ],
+    "gold_reply": "Done: account 40021 is scheduled to move from Pro to Starter at the end of the current billing cycle, so you keep Pro features until then. No data is lost in a downgrade; anything above Starter limits becomes read-only rather than deleted, so you can always upgrade later and pick up where you left off."
+  },
+  {
+    "id": "syn_refund_r_3_0",
+    "category": "refund_request",
+    "gold_tone": "apologetic",
+    "provenance": "synthetic_template",
+    "subject": "Still waiting on refund for espresso machine",
+    "body": "Hello there, I returned the espresso machine (order #18675) 23 days ago and the $128.99 refund still hasn't shown up on my statement. Please sort this out.",
+    "entities": [
+      "#18675",
+      "$128.99"
+    ],
+    "gold_reply": "I'm sorry the refund for order #18675 has taken this long. I've checked the return, confirmed receipt, and pushed the $128.99 refund through manually just now; it should reach your account within 3-5 business days. Apologies again for the wait on the espresso machine."
+  },
+  {
+    "id": "syn_refund_r_3_1",
+    "category": "refund_request",
+    "gold_tone": "apologetic",
+    "provenance": "synthetic_template",
+    "subject": "Still waiting on refund for running shoes",
+    "body": "Team, I returned the running shoes (order #70142) 15 days ago and the $93.99 refund still hasn't shown up on my statement. Regards.",
+    "entities": [
+      "#70142",
+      "$93.99"
+    ],
+    "gold_reply": "I'm sorry the refund for order #70142 has taken this long. I've checked the return, confirmed receipt, and pushed the $93.99 refund through manually just now; it should reach your account within 3-5 business days. Apologies again for the wait on the running shoes."
+  },
+  {
+    "id": "syn_refund_r_3_2",
+    "category": "refund_request",
+    "gold_tone": "apologetic",
+    "provenance": "synthetic_template",
+    "subject": "Still waiting on refund for mechanical keyboard",
+    "body": "Hello, I returned the mechanical keyboard (order #80644) 19 days ago and the $154.25 refund still hasn't shown up on my statement. Please advise.",
+    "entities": [
+      "#80644",
+      "$154.25"
+    ],
+    "gold_reply": "I'm sorry the refund for order #80644 has taken this long. I've checked the return, confirmed receipt, and pushed the $154.25 refund through manually just now; it should reach your account within 3-5 business days. Apologies again for the wait on the mechanical keyboard."
+  },
+  {
+    "id": "syn_refund_r_3_3",
+    "category": "refund_request",
+    "gold_tone": "apologetic",
+    "provenance": "synthetic_template",
+    "subject": "Still waiting on refund for wireless headphones",
+    "body": "Hello, I returned the wireless headphones (order #76784) 11 days ago and the $272.00 refund still hasn't shown up on my statement. Please sort this out.",
+    "entities": [
+      "#76784",
+      "$272.00"
+    ],
+    "gold_reply": "I'm sorry the refund for order #76784 has taken this long. I've checked the return, confirmed receipt, and pushed the $272.00 refund through manually just now; it should reach your account within 3-5 business days. Apologies again for the wait on the wireless headphones."
+  },
+  {
+    "id": "syn_refund_r_3_4",
+    "category": "refund_request",
+    "gold_tone": "apologetic",
+    "provenance": "synthetic_template",
+    "subject": "Still waiting on refund for standing desk",
+    "body": "Hello there, I returned the standing desk (order #30969) 20 days ago and the $368.25 refund still hasn't shown up on my statement. Regards.",
+    "entities": [
+      "#30969",
+      "$368.25"
+    ],
+    "gold_reply": "I'm sorry the refund for order #30969 has taken this long. I've checked the return, confirmed receipt, and pushed the $368.25 refund through manually just now; it should reach your account within 3-5 business days. Apologies again for the wait on the standing desk."
+  },
+  {
+    "id": "syn_refund_r_3_5",
+    "category": "refund_request",
+    "gold_tone": "apologetic",
+    "provenance": "synthetic_template",
+    "subject": "Still waiting on refund for wireless headphones",
+    "body": "Team, I returned the wireless headphones (order #71348) 11 days ago and the $290.99 refund still hasn't shown up on my statement. Regards.",
+    "entities": [
+      "#71348",
+      "$290.99"
+    ],
+    "gold_reply": "I'm sorry the refund for order #71348 has taken this long. I've checked the return, confirmed receipt, and pushed the $290.99 refund through manually just now; it should reach your account within 3-5 business days. Apologies again for the wait on the wireless headphones."
+  },
+  {
+    "id": "syn_refund_r_3_6",
+    "category": "refund_request",
+    "gold_tone": "apologetic",
+    "provenance": "synthetic_template",
+    "subject": "Still waiting on refund for standing desk",
+    "body": "Hello there, I returned the standing desk (order #44973) 17 days ago and the $348.99 refund still hasn't shown up on my statement. Please advise.",
+    "entities": [
+      "#44973",
+      "$348.99"
+    ],
+    "gold_reply": "I'm sorry the refund for order #44973 has taken this long. I've checked the return, confirmed receipt, and pushed the $348.99 refund through manually just now; it should reach your account within 3-5 business days. Apologies again for the wait on the standing desk."
+  },
+  {
+    "id": "syn_refund_r_3_7",
+    "category": "refund_request",
+    "gold_tone": "apologetic",
+    "provenance": "synthetic_template",
+    "subject": "Still waiting on refund for running shoes",
+    "body": "Hi, I returned the running shoes (order #69470) 24 days ago and the $21.99 refund still hasn't shown up on my statement. Please sort this out.",
+    "entities": [
+      "#69470",
+      "$21.99"
+    ],
+    "gold_reply": "I'm sorry the refund for order #69470 has taken this long. I've checked the return, confirmed receipt, and pushed the $21.99 refund through manually just now; it should reach your account within 3-5 business days. Apologies again for the wait on the running shoes."
+  },
+  {
+    "id": "syn_refund_r_4_0",
+    "category": "refund_request",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "How do I return an unopened item?",
+    "body": "Hello, I'd like to return an unopened item from order #49117 and get the $230.50 back. It's within 30 days. What are the steps? Awaiting your reply.",
+    "entities": [
+      "#49117",
+      "$230.50"
+    ],
+    "gold_reply": "Since order #49117 is within the 30-day window and unopened, this is straightforward: I've emailed you a prepaid return label, and the $230.50 refund is issued automatically once the carrier scans the package. No forms needed on your side."
+  },
+  {
+    "id": "syn_refund_r_4_1",
+    "category": "refund_request",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "How do I return an unopened item?",
+    "body": "Hi support, I'd like to return an unopened item from order #31174 and get the $153.00 back. It's within 30 days. What are the steps? Awaiting your reply.",
+    "entities": [
+      "#31174",
+      "$153.00"
+    ],
+    "gold_reply": "Since order #31174 is within the 30-day window and unopened, this is straightforward: I've emailed you a prepaid return label, and the $153.00 refund is issued automatically once the carrier scans the package. No forms needed on your side."
+  },
+  {
+    "id": "syn_refund_r_4_2",
+    "category": "refund_request",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "How do I return an unopened item?",
+    "body": "Hi team, I'd like to return an unopened item from order #74042 and get the $19.00 back. It's within 30 days. What are the steps? Awaiting your reply.",
+    "entities": [
+      "#74042",
+      "$19.00"
+    ],
+    "gold_reply": "Since order #74042 is within the 30-day window and unopened, this is straightforward: I've emailed you a prepaid return label, and the $19.00 refund is issued automatically once the carrier scans the package. No forms needed on your side."
+  },
+  {
+    "id": "syn_refund_r_4_3",
+    "category": "refund_request",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "How do I return an unopened item?",
+    "body": "Hi support, I'd like to return an unopened item from order #41385 and get the $29.50 back. It's within 30 days. What are the steps? Thanks.",
+    "entities": [
+      "#41385",
+      "$29.50"
+    ],
+    "gold_reply": "Since order #41385 is within the 30-day window and unopened, this is straightforward: I've emailed you a prepaid return label, and the $29.50 refund is issued automatically once the carrier scans the package. No forms needed on your side."
+  },
+  {
+    "id": "syn_refund_r_4_4",
+    "category": "refund_request",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "How do I return an unopened item?",
+    "body": "Hi, I'd like to return an unopened item from order #21226 and get the $202.25 back. It's within 30 days. What are the steps? Regards.",
+    "entities": [
+      "#21226",
+      "$202.25"
+    ],
+    "gold_reply": "Since order #21226 is within the 30-day window and unopened, this is straightforward: I've emailed you a prepaid return label, and the $202.25 refund is issued automatically once the carrier scans the package. No forms needed on your side."
+  },
+  {
+    "id": "syn_refund_r_4_5",
+    "category": "refund_request",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "How do I return an unopened item?",
+    "body": "Hi support, I'd like to return an unopened item from order #26483 and get the $47.25 back. It's within 30 days. What are the steps? Please advise.",
+    "entities": [
+      "#26483",
+      "$47.25"
+    ],
+    "gold_reply": "Since order #26483 is within the 30-day window and unopened, this is straightforward: I've emailed you a prepaid return label, and the $47.25 refund is issued automatically once the carrier scans the package. No forms needed on your side."
+  },
+  {
+    "id": "syn_refund_r_4_6",
+    "category": "refund_request",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "How do I return an unopened item?",
+    "body": "Hello, I'd like to return an unopened item from order #44741 and get the $150.25 back. It's within 30 days. What are the steps? Regards.",
+    "entities": [
+      "#44741",
+      "$150.25"
+    ],
+    "gold_reply": "Since order #44741 is within the 30-day window and unopened, this is straightforward: I've emailed you a prepaid return label, and the $150.25 refund is issued automatically once the carrier scans the package. No forms needed on your side."
+  },
+  {
+    "id": "syn_refund_r_4_7",
+    "category": "refund_request",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "How do I return an unopened item?",
+    "body": "Hello there, I'd like to return an unopened item from order #36365 and get the $197.99 back. It's within 30 days. What are the steps? Please sort this out.",
+    "entities": [
+      "#36365",
+      "$197.99"
+    ],
+    "gold_reply": "Since order #36365 is within the 30-day window and unopened, this is straightforward: I've emailed you a prepaid return label, and the $197.99 refund is issued automatically once the carrier scans the package. No forms needed on your side."
+  },
+  {
+    "id": "syn_billing__5_0",
+    "category": "billing_issue",
+    "gold_tone": "apologetic",
+    "provenance": "synthetic_template",
+    "subject": "Unexpected charge on my account",
+    "body": "Hello, There's a charge of $92.99 on my account (tara.r@example.com) that I don't recognize from this week. Can you explain or reverse it? Please advise.",
+    "entities": [
+      "$92.99",
+      "tara.r@example.com"
+    ],
+    "gold_reply": "Thanks for flagging this. I've reviewed tara.r@example.com and the $92.99 charge was applied in error on our side, so I've reversed it; you'll see the credit within 5-7 business days. Sorry for the confusion this caused."
+  },
+  {
+    "id": "syn_billing__5_1",
+    "category": "billing_issue",
+    "gold_tone": "apologetic",
+    "provenance": "synthetic_template",
+    "subject": "Unexpected charge on my account",
+    "body": "Hi, There's a charge of $17.99 on my account (aarav.s@mailbox.io) that I don't recognize from this week. Can you explain or reverse it? Thanks.",
+    "entities": [
+      "$17.99",
+      "aarav.s@mailbox.io"
+    ],
+    "gold_reply": "Thanks for flagging this. I've reviewed aarav.s@mailbox.io and the $17.99 charge was applied in error on our side, so I've reversed it; you'll see the credit within 5-7 business days. Sorry for the confusion this caused."
+  },
+  {
+    "id": "syn_billing__5_2",
+    "category": "billing_issue",
+    "gold_tone": "apologetic",
+    "provenance": "synthetic_template",
+    "subject": "Unexpected charge on my account",
+    "body": "Hi team, There's a charge of $99.00 on my account (ananya.k@example.com) that I don't recognize from this week. Can you explain or reverse it? Thanks.",
+    "entities": [
+      "$99.00",
+      "ananya.k@example.com"
+    ],
+    "gold_reply": "Thanks for flagging this. I've reviewed ananya.k@example.com and the $99.00 charge was applied in error on our side, so I've reversed it; you'll see the credit within 5-7 business days. Sorry for the confusion this caused."
+  },
+  {
+    "id": "syn_billing__5_3",
+    "category": "billing_issue",
+    "gold_tone": "apologetic",
+    "provenance": "synthetic_template",
+    "subject": "Unexpected charge on my account",
+    "body": "Hi support, There's a charge of $74.50 on my account (rohan.r@mailbox.io) that I don't recognize from this week. Can you explain or reverse it? Please advise.",
+    "entities": [
+      "$74.50",
+      "rohan.r@mailbox.io"
+    ],
+    "gold_reply": "Thanks for flagging this. I've reviewed rohan.r@mailbox.io and the $74.50 charge was applied in error on our side, so I've reversed it; you'll see the credit within 5-7 business days. Sorry for the confusion this caused."
+  },
+  {
+    "id": "syn_billing__5_4",
+    "category": "billing_issue",
+    "gold_tone": "apologetic",
+    "provenance": "synthetic_template",
+    "subject": "Unexpected charge on my account",
+    "body": "Hello, There's a charge of $101.25 on my account (ananya.r@corpmail.net) that I don't recognize from this week. Can you explain or reverse it? Thanks.",
+    "entities": [
+      "$101.25",
+      "ananya.r@corpmail.net"
+    ],
+    "gold_reply": "Thanks for flagging this. I've reviewed ananya.r@corpmail.net and the $101.25 charge was applied in error on our side, so I've reversed it; you'll see the credit within 5-7 business days. Sorry for the confusion this caused."
+  },
+  {
+    "id": "syn_billing__5_5",
+    "category": "billing_issue",
+    "gold_tone": "apologetic",
+    "provenance": "synthetic_template",
+    "subject": "Unexpected charge on my account",
+    "body": "Hello there, There's a charge of $21.25 on my account (isha.r@corpmail.net) that I don't recognize from this week. Can you explain or reverse it? Please sort this out.",
+    "entities": [
+      "$21.25",
+      "isha.r@corpmail.net"
+    ],
+    "gold_reply": "Thanks for flagging this. I've reviewed isha.r@corpmail.net and the $21.25 charge was applied in error on our side, so I've reversed it; you'll see the credit within 5-7 business days. Sorry for the confusion this caused."
+  },
+  {
+    "id": "syn_billing__5_6",
+    "category": "billing_issue",
+    "gold_tone": "apologetic",
+    "provenance": "synthetic_template",
+    "subject": "Unexpected charge on my account",
+    "body": "Hi, There's a charge of $15.00 on my account (aarav.r@ourco.com) that I don't recognize from this week. Can you explain or reverse it? Please advise.",
+    "entities": [
+      "$15.00",
+      "aarav.r@ourco.com"
+    ],
+    "gold_reply": "Thanks for flagging this. I've reviewed aarav.r@ourco.com and the $15.00 charge was applied in error on our side, so I've reversed it; you'll see the credit within 5-7 business days. Sorry for the confusion this caused."
+  },
+  {
+    "id": "syn_billing__5_7",
+    "category": "billing_issue",
+    "gold_tone": "apologetic",
+    "provenance": "synthetic_template",
+    "subject": "Unexpected charge on my account",
+    "body": "Hello there, There's a charge of $33.50 on my account (dev.r@mailbox.io) that I don't recognize from this week. Can you explain or reverse it? Please advise.",
+    "entities": [
+      "$33.50",
+      "dev.r@mailbox.io"
+    ],
+    "gold_reply": "Thanks for flagging this. I've reviewed dev.r@mailbox.io and the $33.50 charge was applied in error on our side, so I've reversed it; you'll see the credit within 5-7 business days. Sorry for the confusion this caused."
+  },
+  {
+    "id": "syn_billing__6_0",
+    "category": "billing_issue",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "Need a copy of the May invoice",
+    "body": "Hi, Could you resend the May invoice for account orbit-355? Finance can't locate it. Thanks in advance.",
+    "entities": [
+      "May",
+      "orbit-355"
+    ],
+    "gold_reply": "Of course. I've just re-sent the May invoice for account orbit-355 to your billing email, and also attached a PDF copy to this thread so finance has it immediately. Let me know if any other months are missing."
+  },
+  {
+    "id": "syn_billing__6_1",
+    "category": "billing_issue",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "Need a copy of the February invoice",
+    "body": "Hi support, Could you resend the February invoice for account acme-767? Finance can't locate it. Thanks.",
+    "entities": [
+      "February",
+      "acme-767"
+    ],
+    "gold_reply": "Of course. I've just re-sent the February invoice for account acme-767 to your billing email, and also attached a PDF copy to this thread so finance has it immediately. Let me know if any other months are missing."
+  },
+  {
+    "id": "syn_billing__6_2",
+    "category": "billing_issue",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "Need a copy of the February invoice",
+    "body": "Hello there, Could you resend the February invoice for account nova-270? Finance can't locate it. Thanks in advance.",
+    "entities": [
+      "February",
+      "nova-270"
+    ],
+    "gold_reply": "Of course. I've just re-sent the February invoice for account nova-270 to your billing email, and also attached a PDF copy to this thread so finance has it immediately. Let me know if any other months are missing."
+  },
+  {
+    "id": "syn_billing__6_3",
+    "category": "billing_issue",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "Need a copy of the October invoice",
+    "body": "Hello there, Could you resend the October invoice for account nova-985? Finance can't locate it. Thanks.",
+    "entities": [
+      "October",
+      "nova-985"
+    ],
+    "gold_reply": "Of course. I've just re-sent the October invoice for account nova-985 to your billing email, and also attached a PDF copy to this thread so finance has it immediately. Let me know if any other months are missing."
+  },
+  {
+    "id": "syn_billing__6_4",
+    "category": "billing_issue",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "Need a copy of the March invoice",
+    "body": "Hello there, Could you resend the March invoice for account orbit-102? Finance can't locate it. Awaiting your reply.",
+    "entities": [
+      "March",
+      "orbit-102"
+    ],
+    "gold_reply": "Of course. I've just re-sent the March invoice for account orbit-102 to your billing email, and also attached a PDF copy to this thread so finance has it immediately. Let me know if any other months are missing."
+  },
+  {
+    "id": "syn_billing__6_5",
+    "category": "billing_issue",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "Need a copy of the October invoice",
+    "body": "Team, Could you resend the October invoice for account zenith-533? Finance can't locate it. Please sort this out.",
+    "entities": [
+      "October",
+      "zenith-533"
+    ],
+    "gold_reply": "Of course. I've just re-sent the October invoice for account zenith-533 to your billing email, and also attached a PDF copy to this thread so finance has it immediately. Let me know if any other months are missing."
+  },
+  {
+    "id": "syn_billing__6_6",
+    "category": "billing_issue",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "Need a copy of the October invoice",
+    "body": "Hi team, Could you resend the October invoice for account nova-294? Finance can't locate it. Please advise.",
+    "entities": [
+      "October",
+      "nova-294"
+    ],
+    "gold_reply": "Of course. I've just re-sent the October invoice for account nova-294 to your billing email, and also attached a PDF copy to this thread so finance has it immediately. Let me know if any other months are missing."
+  },
+  {
+    "id": "syn_billing__6_7",
+    "category": "billing_issue",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "Need a copy of the January invoice",
+    "body": "Hi team, Could you resend the January invoice for account acme-865? Finance can't locate it. Thanks.",
+    "entities": [
+      "January",
+      "acme-865"
+    ],
+    "gold_reply": "Of course. I've just re-sent the January invoice for account acme-865 to your billing email, and also attached a PDF copy to this thread so finance has it immediately. Let me know if any other months are missing."
+  },
+  {
+    "id": "syn_feature__7_0",
+    "category": "feature_question",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "Does the Starter plan support 20 users?",
+    "body": "Hello there, We're a team of 20 considering the Starter plan. Does it support that many seats, and can we add more later without migrating? Regards.",
+    "entities": [
+      "Starter",
+      "20"
+    ],
+    "gold_reply": "Yes, the Starter plan comfortably supports 20 seats, and you can add more at any time from Settings without any migration; billing just adjusts pro-rata. Happy to arrange a quick demo for the team if that helps."
+  },
+  {
+    "id": "syn_feature__7_1",
+    "category": "feature_question",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "Does the Pro plan support 5 users?",
+    "body": "Hi support, We're a team of 5 considering the Pro plan. Does it support that many seats, and can we add more later without migrating? Thanks.",
+    "entities": [
+      "Pro",
+      "5"
+    ],
+    "gold_reply": "Yes, the Pro plan comfortably supports 5 seats, and you can add more at any time from Settings without any migration; billing just adjusts pro-rata. Happy to arrange a quick demo for the team if that helps."
+  },
+  {
+    "id": "syn_feature__7_2",
+    "category": "feature_question",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "Does the Pro plan support 5 users?",
+    "body": "Hi support, We're a team of 5 considering the Pro plan. Does it support that many seats, and can we add more later without migrating? Thanks.",
+    "entities": [
+      "Pro",
+      "5"
+    ],
+    "gold_reply": "Yes, the Pro plan comfortably supports 5 seats, and you can add more at any time from Settings without any migration; billing just adjusts pro-rata. Happy to arrange a quick demo for the team if that helps."
+  },
+  {
+    "id": "syn_feature__7_3",
+    "category": "feature_question",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "Does the Pro plan support 15 users?",
+    "body": "Hi, We're a team of 15 considering the Pro plan. Does it support that many seats, and can we add more later without migrating? Regards.",
+    "entities": [
+      "Pro",
+      "15"
+    ],
+    "gold_reply": "Yes, the Pro plan comfortably supports 15 seats, and you can add more at any time from Settings without any migration; billing just adjusts pro-rata. Happy to arrange a quick demo for the team if that helps."
+  },
+  {
+    "id": "syn_feature__7_4",
+    "category": "feature_question",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "Does the Pro plan support 20 users?",
+    "body": "Hi support, We're a team of 20 considering the Pro plan. Does it support that many seats, and can we add more later without migrating? Thanks.",
+    "entities": [
+      "Pro",
+      "20"
+    ],
+    "gold_reply": "Yes, the Pro plan comfortably supports 20 seats, and you can add more at any time from Settings without any migration; billing just adjusts pro-rata. Happy to arrange a quick demo for the team if that helps."
+  },
+  {
+    "id": "syn_feature__7_5",
+    "category": "feature_question",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "Does the Starter plan support 15 users?",
+    "body": "Team, We're a team of 15 considering the Starter plan. Does it support that many seats, and can we add more later without migrating? Regards.",
+    "entities": [
+      "Starter",
+      "15"
+    ],
+    "gold_reply": "Yes, the Starter plan comfortably supports 15 seats, and you can add more at any time from Settings without any migration; billing just adjusts pro-rata. Happy to arrange a quick demo for the team if that helps."
+  },
+  {
+    "id": "syn_feature__7_6",
+    "category": "feature_question",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "Does the Business plan support 12 users?",
+    "body": "Hello, We're a team of 12 considering the Business plan. Does it support that many seats, and can we add more later without migrating? Please sort this out.",
+    "entities": [
+      "Business",
+      "12"
+    ],
+    "gold_reply": "Yes, the Business plan comfortably supports 12 seats, and you can add more at any time from Settings without any migration; billing just adjusts pro-rata. Happy to arrange a quick demo for the team if that helps."
+  },
+  {
+    "id": "syn_feature__7_7",
+    "category": "feature_question",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "Does the Business plan support 8 users?",
+    "body": "Hi team, We're a team of 8 considering the Business plan. Does it support that many seats, and can we add more later without migrating? Thanks in advance.",
+    "entities": [
+      "Business",
+      "8"
+    ],
+    "gold_reply": "Yes, the Business plan comfortably supports 8 seats, and you can add more at any time from Settings without any migration; billing just adjusts pro-rata. Happy to arrange a quick demo for the team if that helps."
+  },
+  {
+    "id": "syn_feature__8_0",
+    "category": "feature_question",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "Mobile app availability?",
+    "body": "Team, Is there a mobile app on the Pro plan, and does it support push notifications for assigned tickets? Please sort this out.",
+    "entities": [
+      "Pro"
+    ],
+    "gold_reply": "Yes on both counts: the mobile app is included on the Pro plan for iOS and Android, and push notifications for tickets assigned to you are on by default (configurable per inbox). You can install it from the app stores and log in with your existing credentials."
+  },
+  {
+    "id": "syn_feature__8_1",
+    "category": "feature_question",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "Mobile app availability?",
+    "body": "Hello there, Is there a mobile app on the Business plan, and does it support push notifications for assigned tickets? Awaiting your reply.",
+    "entities": [
+      "Business"
+    ],
+    "gold_reply": "Yes on both counts: the mobile app is included on the Business plan for iOS and Android, and push notifications for tickets assigned to you are on by default (configurable per inbox). You can install it from the app stores and log in with your existing credentials."
+  },
+  {
+    "id": "syn_feature__8_2",
+    "category": "feature_question",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "Mobile app availability?",
+    "body": "Hi, Is there a mobile app on the Starter plan, and does it support push notifications for assigned tickets? Thanks in advance.",
+    "entities": [
+      "Starter"
+    ],
+    "gold_reply": "Yes on both counts: the mobile app is included on the Starter plan for iOS and Android, and push notifications for tickets assigned to you are on by default (configurable per inbox). You can install it from the app stores and log in with your existing credentials."
+  },
+  {
+    "id": "syn_feature__8_3",
+    "category": "feature_question",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "Mobile app availability?",
+    "body": "Hi, Is there a mobile app on the Starter plan, and does it support push notifications for assigned tickets? Regards.",
+    "entities": [
+      "Starter"
+    ],
+    "gold_reply": "Yes on both counts: the mobile app is included on the Starter plan for iOS and Android, and push notifications for tickets assigned to you are on by default (configurable per inbox). You can install it from the app stores and log in with your existing credentials."
+  },
+  {
+    "id": "syn_feature__8_4",
+    "category": "feature_question",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "Mobile app availability?",
+    "body": "Hi support, Is there a mobile app on the Pro plan, and does it support push notifications for assigned tickets? Awaiting your reply.",
+    "entities": [
+      "Pro"
+    ],
+    "gold_reply": "Yes on both counts: the mobile app is included on the Pro plan for iOS and Android, and push notifications for tickets assigned to you are on by default (configurable per inbox). You can install it from the app stores and log in with your existing credentials."
+  },
+  {
+    "id": "syn_feature__8_5",
+    "category": "feature_question",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "Mobile app availability?",
+    "body": "Hi team, Is there a mobile app on the Pro plan, and does it support push notifications for assigned tickets? Thanks.",
+    "entities": [
+      "Pro"
+    ],
+    "gold_reply": "Yes on both counts: the mobile app is included on the Pro plan for iOS and Android, and push notifications for tickets assigned to you are on by default (configurable per inbox). You can install it from the app stores and log in with your existing credentials."
+  },
+  {
+    "id": "syn_feature__8_6",
+    "category": "feature_question",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "Mobile app availability?",
+    "body": "Hi team, Is there a mobile app on the Pro plan, and does it support push notifications for assigned tickets? Awaiting your reply.",
+    "entities": [
+      "Pro"
+    ],
+    "gold_reply": "Yes on both counts: the mobile app is included on the Pro plan for iOS and Android, and push notifications for tickets assigned to you are on by default (configurable per inbox). You can install it from the app stores and log in with your existing credentials."
+  },
+  {
+    "id": "syn_feature__8_7",
+    "category": "feature_question",
+    "gold_tone": "informative",
+    "provenance": "synthetic_template",
+    "subject": "Mobile app availability?",
+    "body": "Hello there, Is there a mobile app on the Pro plan, and does it support push notifications for assigned tickets? Regards.",
+    "entities": [
+      "Pro"
+    ],
+    "gold_reply": "Yes on both counts: the mobile app is included on the Pro plan for iOS and Android, and push notifications for tickets assigned to you are on by default (configurable per inbox). You can install it from the app stores and log in with your existing credentials."
+  },
+  {
+    "id": "syn_complain_9_0",
+    "category": "complaint",
+    "gold_tone": "apologetic",
+    "provenance": "synthetic_template",
+    "subject": "No response for days",
+    "body": "Team, It has been 7 days since I opened my ticket and total silence since. We're paying for the Starter plan. This is not okay. Regards.",
+    "entities": [
+      "7 days",
+      "Starter"
+    ],
+    "gold_reply": "You're right, 7 days of silence on the Starter plan is not okay, and I'm sorry. I've located your ticket and escalated it to a senior specialist who will reply within the hour with a concrete answer, and I'll stay on the thread until it's resolved."
+  },
+  {
+    "id": "syn_complain_9_1",
+    "category": "complaint",
+    "gold_tone": "apologetic",
+    "provenance": "synthetic_template",
+    "subject": "No response for days",
+    "body": "Hello, It has been 7 days since I opened my ticket and total silence since. We're paying for the Starter plan. This is not okay. Awaiting your reply.",
+    "entities": [
+      "7 days",
+      "Starter"
+    ],
+    "gold_reply": "You're right, 7 days of silence on the Starter plan is not okay, and I'm sorry. I've located your ticket and escalated it to a senior specialist who will reply within the hour with a concrete answer, and I'll stay on the thread until it's resolved."
+  },
+  {
+    "id": "syn_complain_9_2",
+    "category": "complaint",
+    "gold_tone": "apologetic",
+    "provenance": "synthetic_template",
+    "subject": "No response for days",
+    "body": "Team, It has been 4 days since I opened my ticket and total silence since. We're paying for the Starter plan. This is not okay. Regards.",
+    "entities": [
+      "4 days",
+      "Starter"
+    ],
+    "gold_reply": "You're right, 4 days of silence on the Starter plan is not okay, and I'm sorry. I've located your ticket and escalated it to a senior specialist who will reply within the hour with a concrete answer, and I'll stay on the thread until it's resolved."
+  },
+  {
+    "id": "syn_complain_9_3",
+    "category": "complaint",
+    "gold_tone": "apologetic",
+    "provenance": "synthetic_template",
+    "subject": "No response for days",
+    "body": "Hi team, It has been 5 days since I opened my ticket and total silence since. We're paying for the Business plan. This is not okay. Regards.",
+    "entities": [
+      "5 days",
+      "Business"
+    ],
+    "gold_reply": "You're right, 5 days of silence on the Business plan is not okay, and I'm sorry. I've located your ticket and escalated it to a senior specialist who will reply within the hour with a concrete answer, and I'll stay on the thread until it's resolved."
+  },
+  {
+    "id": "syn_complain_9_4",
+    "category": "complaint",
+    "gold_tone": "apologetic",
+    "provenance": "synthetic_template",
+    "subject": "No response for days",
+    "body": "Hello, It has been 6 days since I opened my ticket and total silence since. We're paying for the Business plan. This is not okay. Please sort this out.",
+    "entities": [
+      "6 days",
+      "Business"
+    ],
+    "gold_reply": "You're right, 6 days of silence on the Business plan is not okay, and I'm sorry. I've located your ticket and escalated it to a senior specialist who will reply within the hour with a concrete answer, and I'll stay on the thread until it's resolved."
+  },
+  {
+    "id": "syn_complain_9_5",
+    "category": "complaint",
+    "gold_tone": "apologetic",
+    "provenance": "synthetic_template",
+    "subject": "No response for days",
+    "body": "Hi team, It has been 7 days since I opened my ticket and total silence since. We're paying for the Enterprise plan. This is not okay. Thanks.",
+    "entities": [
+      "7 days",
+      "Enterprise"
+    ],
+    "gold_reply": "You're right, 7 days of silence on the Enterprise plan is not okay, and I'm sorry. I've located your ticket and escalated it to a senior specialist who will reply within the hour with a concrete answer, and I'll stay on the thread until it's resolved."
+  },
+  {
+    "id": "syn_complain_9_6",
+    "category": "complaint",
+    "gold_tone": "apologetic",
+    "provenance": "synthetic_template",
+    "subject": "No response for days",
+    "body": "Hi team, It has been 4 days since I opened my ticket and total silence since. We're paying for the Enterprise plan. This is not okay. Thanks.",
+    "entities": [
+      "4 days",
+      "Enterprise"
+    ],
+    "gold_reply": "You're right, 4 days of silence on the Enterprise plan is not okay, and I'm sorry. I've located your ticket and escalated it to a senior specialist who will reply within the hour with a concrete answer, and I'll stay on the thread until it's resolved."
+  },
+  {
+    "id": "syn_complain_9_7",
+    "category": "complaint",
+    "gold_tone": "apologetic",
+    "provenance": "synthetic_template",
+    "subject": "No response for days",
+    "body": "Hello, It has been 3 days since I opened my ticket and total silence since. We're paying for the Business plan. This is not okay. Please sort this out.",
+    "entities": [
+      "3 days",
+      "Business"
+    ],
+    "gold_reply": "You're right, 3 days of silence on the Business plan is not okay, and I'm sorry. I've located your ticket and escalated it to a senior specialist who will reply within the hour with a concrete answer, and I'll stay on the thread until it's resolved."
+  },
+  {
+    "id": "syn_complain_10_0",
+    "category": "complaint",
+    "gold_tone": "apologetic",
+    "provenance": "synthetic_template",
+    "subject": "Damaged office chair received",
+    "body": "Team, The office chair from order #31178 arrived with visible damage to the packaging and the item itself. Very disappointing. Thanks in advance.",
+    "entities": [
+      "#31178"
+    ],
+    "gold_reply": "I'm sorry the office chair from order #31178 arrived damaged, that's a frustrating unboxing. I've dispatched a replacement with express shipping at no cost, and there's no need to return the damaged one. A photo for our carrier claim would help but is entirely optional."
+  },
+  {
+    "id": "syn_complain_10_1",
+    "category": "complaint",
+    "gold_tone": "apologetic",
+    "provenance": "synthetic_template",
+    "subject": "Damaged mechanical keyboard received",
+    "body": "Hi, The mechanical keyboard from order #83519 arrived with visible damage to the packaging and the item itself. Very disappointing. Thanks.",
+    "entities": [
+      "#83519"
+    ],
+    "gold_reply": "I'm sorry the mechanical keyboard from order #83519 arrived damaged, that's a frustrating unboxing. I've dispatched a replacement with express shipping at no cost, and there's no need to return the damaged one. A photo for our carrier claim would help but is entirely optional."
+  },
+  {
+    "id": "syn_complain_10_2",
+    "category": "complaint",
+    "gold_tone": "apologetic",
+    "provenance": "synthetic_template",
+    "subject": "Damaged standing desk received",
+    "body": "Hi support, The standing desk from order #29536 arrived with visible damage to the packaging and the item itself. Very disappointing. Thanks.",
+    "entities": [
+      "#29536"
+    ],
+    "gold_reply": "I'm sorry the standing desk from order #29536 arrived damaged, that's a frustrating unboxing. I've dispatched a replacement with express shipping at no cost, and there's no need to return the damaged one. A photo for our carrier claim would help but is entirely optional."
+  },
+  {
+    "id": "syn_complain_10_3",
+    "category": "complaint",
+    "gold_tone": "apologetic",
+    "provenance": "synthetic_template",
+    "subject": "Damaged backpack received",
+    "body": "Hi support, The backpack from order #86350 arrived with visible damage to the packaging and the item itself. Very disappointing. Please advise.",
+    "entities": [
+      "#86350"
+    ],
+    "gold_reply": "I'm sorry the backpack from order #86350 arrived damaged, that's a frustrating unboxing. I've dispatched a replacement with express shipping at no cost, and there's no need to return the damaged one. A photo for our carrier claim would help but is entirely optional."
+  },
+  {
+    "id": "syn_complain_10_4",
+    "category": "complaint",
+    "gold_tone": "apologetic",
+    "provenance": "synthetic_template",
+    "subject": "Damaged mechanical keyboard received",
+    "body": "Hi, The mechanical keyboard from order #26704 arrived with visible damage to the packaging and the item itself. Very disappointing. Awaiting your reply.",
+    "entities": [
+      "#26704"
+    ],
+    "gold_reply": "I'm sorry the mechanical keyboard from order #26704 arrived damaged, that's a frustrating unboxing. I've dispatched a replacement with express shipping at no cost, and there's no need to return the damaged one. A photo for our carrier claim would help but is entirely optional."
+  },
+  {
+    "id": "syn_complain_10_5",
+    "category": "complaint",
+    "gold_tone": "apologetic",
+    "provenance": "synthetic_template",
+    "subject": "Damaged backpack received",
+    "body": "Hi team, The backpack from order #15229 arrived with visible damage to the packaging and the item itself. Very disappointing. Please advise.",
+    "entities": [
+      "#15229"
+    ],
+    "gold_reply": "I'm sorry the backpack from order #15229 arrived damaged, that's a frustrating unboxing. I've dispatched a replacement with express shipping at no cost, and there's no need to return the damaged one. A photo for our carrier claim would help but is entirely optional."
+  },
+  {
+    "id": "syn_complain_10_6",
+    "category": "complaint",
+    "gold_tone": "apologetic",
+    "provenance": "synthetic_template",
+    "subject": "Damaged espresso machine received",
+    "body": "Hi, The espresso machine from order #97416 arrived with visible damage to the packaging and the item itself. Very disappointing. Awaiting your reply.",
+    "entities": [
+      "#97416"
+    ],
+    "gold_reply": "I'm sorry the espresso machine from order #97416 arrived damaged, that's a frustrating unboxing. I've dispatched a replacement with express shipping at no cost, and there's no need to return the damaged one. A photo for our carrier claim would help but is entirely optional."
+  },
+  {
+    "id": "syn_complain_10_7",
+    "category": "complaint",
+    "gold_tone": "apologetic",
+    "provenance": "synthetic_template",
+    "subject": "Damaged mechanical keyboard received",
+    "body": "Team, The mechanical keyboard from order #91351 arrived with visible damage to the packaging and the item itself. Very disappointing. Please advise.",
+    "entities": [
+      "#91351"
+    ],
+    "gold_reply": "I'm sorry the mechanical keyboard from order #91351 arrived damaged, that's a frustrating unboxing. I've dispatched a replacement with express shipping at no cost, and there's no need to return the damaged one. A photo for our carrier claim would help but is entirely optional."
+  },
+  {
+    "id": "syn_praise_11_0",
+    "category": "praise",
+    "gold_tone": "enthusiastic",
+    "provenance": "synthetic_template",
+    "subject": "Great support experience",
+    "body": "Hello, Just wanted to say Ananya from your team resolved my issue in one reply, first try. Refreshing to see. Pass it on.",
+    "entities": [
+      "Ananya"
+    ],
+    "gold_reply": "Thank you so much for writing in, this genuinely made our day! I've passed your note to Ananya and their manager; one-reply resolutions are exactly what we aim for and it's wonderful to hear it landed. We're here anytime."
+  },
+  {
+    "id": "syn_praise_11_1",
+    "category": "praise",
+    "gold_tone": "enthusiastic",
+    "provenance": "synthetic_template",
+    "subject": "Great support experience",
+    "body": "Hello there, Just wanted to say Kabir from your team resolved my issue in one reply, first try. Refreshing to see. Pass it on.",
+    "entities": [
+      "Kabir"
+    ],
+    "gold_reply": "Thank you so much for writing in, this genuinely made our day! I've passed your note to Kabir and their manager; one-reply resolutions are exactly what we aim for and it's wonderful to hear it landed. We're here anytime."
+  },
+  {
+    "id": "syn_praise_11_2",
+    "category": "praise",
+    "gold_tone": "enthusiastic",
+    "provenance": "synthetic_template",
+    "subject": "Great support experience",
+    "body": "Hello, Just wanted to say Aarav from your team resolved my issue in one reply, first try. Refreshing to see. Pass it on.",
+    "entities": [
+      "Aarav"
+    ],
+    "gold_reply": "Thank you so much for writing in, this genuinely made our day! I've passed your note to Aarav and their manager; one-reply resolutions are exactly what we aim for and it's wonderful to hear it landed. We're here anytime."
+  },
+  {
+    "id": "syn_praise_11_3",
+    "category": "praise",
+    "gold_tone": "enthusiastic",
+    "provenance": "synthetic_template",
+    "subject": "Great support experience",
+    "body": "Hi team, Just wanted to say Zoya from your team resolved my issue in one reply, first try. Refreshing to see. Pass it on.",
+    "entities": [
+      "Zoya"
+    ],
+    "gold_reply": "Thank you so much for writing in, this genuinely made our day! I've passed your note to Zoya and their manager; one-reply resolutions are exactly what we aim for and it's wonderful to hear it landed. We're here anytime."
+  },
+  {
+    "id": "syn_praise_11_4",
+    "category": "praise",
+    "gold_tone": "enthusiastic",
+    "provenance": "synthetic_template",
+    "subject": "Great support experience",
+    "body": "Team, Just wanted to say Vikram from your team resolved my issue in one reply, first try. Refreshing to see. Pass it on.",
+    "entities": [
+      "Vikram"
+    ],
+    "gold_reply": "Thank you so much for writing in, this genuinely made our day! I've passed your note to Vikram and their manager; one-reply resolutions are exactly what we aim for and it's wonderful to hear it landed. We're here anytime."
+  },
+  {
+    "id": "syn_praise_11_5",
+    "category": "praise",
+    "gold_tone": "enthusiastic",
+    "provenance": "synthetic_template",
+    "subject": "Great support experience",
+    "body": "Hello, Just wanted to say Zoya from your team resolved my issue in one reply, first try. Refreshing to see. Pass it on.",
+    "entities": [
+      "Zoya"
+    ],
+    "gold_reply": "Thank you so much for writing in, this genuinely made our day! I've passed your note to Zoya and their manager; one-reply resolutions are exactly what we aim for and it's wonderful to hear it landed. We're here anytime."
+  },
+  {
+    "id": "syn_praise_11_6",
+    "category": "praise",
+    "gold_tone": "enthusiastic",
+    "provenance": "synthetic_template",
+    "subject": "Great support experience",
+    "body": "Hello, Just wanted to say Rohan from your team resolved my issue in one reply, first try. Refreshing to see. Pass it on.",
+    "entities": [
+      "Rohan"
+    ],
+    "gold_reply": "Thank you so much for writing in, this genuinely made our day! I've passed your note to Rohan and their manager; one-reply resolutions are exactly what we aim for and it's wonderful to hear it landed. We're here anytime."
+  },
+  {
+    "id": "syn_praise_11_7",
+    "category": "praise",
+    "gold_tone": "enthusiastic",
+    "provenance": "synthetic_template",
+    "subject": "Great support experience",
+    "body": "Hi, Just wanted to say Zoya from your team resolved my issue in one reply, first try. Refreshing to see. Pass it on.",
+    "entities": [
+      "Zoya"
+    ],
+    "gold_reply": "Thank you so much for writing in, this genuinely made our day! I've passed your note to Zoya and their manager; one-reply resolutions are exactly what we aim for and it's wonderful to hear it landed. We're here anytime."
+  },
+  {
+    "id": "syn_account__12_0",
+    "category": "account_change",
+    "gold_tone": "neutral",
+    "provenance": "synthetic_template",
+    "subject": "Upgrade to Pro",
+    "body": "Hello, Please upgrade account 60140 from Starter to Pro effective immediately. We need the higher limits this week. Please advise.",
+    "entities": [
+      "60140",
+      "Starter",
+      "Pro"
+    ],
+    "gold_reply": "Done: account 60140 has been upgraded from Starter to Pro effective immediately, so the higher limits are live now. Billing switches to the new rate pro-rata from today; the confirmation email is on its way."
+  },
+  {
+    "id": "syn_account__12_1",
+    "category": "account_change",
+    "gold_tone": "neutral",
+    "provenance": "synthetic_template",
+    "subject": "Upgrade to Pro",
+    "body": "Hello, Please upgrade account 70332 from Business to Pro effective immediately. We need the higher limits this week. Please advise.",
+    "entities": [
+      "70332",
+      "Business",
+      "Pro"
+    ],
+    "gold_reply": "Done: account 70332 has been upgraded from Business to Pro effective immediately, so the higher limits are live now. Billing switches to the new rate pro-rata from today; the confirmation email is on its way."
+  },
+  {
+    "id": "syn_account__12_2",
+    "category": "account_change",
+    "gold_tone": "neutral",
+    "provenance": "synthetic_template",
+    "subject": "Upgrade to Enterprise",
+    "body": "Hi team, Please upgrade account 13101 from Pro to Enterprise effective immediately. We need the higher limits this week. Awaiting your reply.",
+    "entities": [
+      "13101",
+      "Pro",
+      "Enterprise"
+    ],
+    "gold_reply": "Done: account 13101 has been upgraded from Pro to Enterprise effective immediately, so the higher limits are live now. Billing switches to the new rate pro-rata from today; the confirmation email is on its way."
+  },
+  {
+    "id": "syn_account__12_3",
+    "category": "account_change",
+    "gold_tone": "neutral",
+    "provenance": "synthetic_template",
+    "subject": "Upgrade to Pro",
+    "body": "Team, Please upgrade account 19099 from Business to Pro effective immediately. We need the higher limits this week. Regards.",
+    "entities": [
+      "19099",
+      "Business",
+      "Pro"
+    ],
+    "gold_reply": "Done: account 19099 has been upgraded from Business to Pro effective immediately, so the higher limits are live now. Billing switches to the new rate pro-rata from today; the confirmation email is on its way."
+  },
+  {
+    "id": "syn_account__12_4",
+    "category": "account_change",
+    "gold_tone": "neutral",
+    "provenance": "synthetic_template",
+    "subject": "Upgrade to Starter",
+    "body": "Hi, Please upgrade account 62386 from Business to Starter effective immediately. We need the higher limits this week. Awaiting your reply.",
+    "entities": [
+      "62386",
+      "Business",
+      "Starter"
+    ],
+    "gold_reply": "Done: account 62386 has been upgraded from Business to Starter effective immediately, so the higher limits are live now. Billing switches to the new rate pro-rata from today; the confirmation email is on its way."
+  },
+  {
+    "id": "syn_account__12_5",
+    "category": "account_change",
+    "gold_tone": "neutral",
+    "provenance": "synthetic_template",
+    "subject": "Upgrade to Starter",
+    "body": "Hi, Please upgrade account 33405 from Business to Starter effective immediately. We need the higher limits this week. Regards.",
+    "entities": [
+      "33405",
+      "Business",
+      "Starter"
+    ],
+    "gold_reply": "Done: account 33405 has been upgraded from Business to Starter effective immediately, so the higher limits are live now. Billing switches to the new rate pro-rata from today; the confirmation email is on its way."
+  },
+  {
+    "id": "syn_account__12_6",
+    "category": "account_change",
+    "gold_tone": "neutral",
+    "provenance": "synthetic_template",
+    "subject": "Upgrade to Enterprise",
+    "body": "Hi team, Please upgrade account 66959 from Business to Enterprise effective immediately. We need the higher limits this week. Thanks in advance.",
+    "entities": [
+      "66959",
+      "Business",
+      "Enterprise"
+    ],
+    "gold_reply": "Done: account 66959 has been upgraded from Business to Enterprise effective immediately, so the higher limits are live now. Billing switches to the new rate pro-rata from today; the confirmation email is on its way."
+  },
+  {
+    "id": "syn_account__12_7",
+    "category": "account_change",
+    "gold_tone": "neutral",
+    "provenance": "synthetic_template",
+    "subject": "Upgrade to Pro",
+    "body": "Hi support, Please upgrade account 89457 from Starter to Pro effective immediately. We need the higher limits this week. Please advise.",
+    "entities": [
+      "89457",
+      "Starter",
+      "Pro"
+    ],
+    "gold_reply": "Done: account 89457 has been upgraded from Starter to Pro effective immediately, so the higher limits are live now. Billing switches to the new rate pro-rata from today; the confirmation email is on its way."
+  },
+  {
+    "id": "syn_account__13_0",
+    "category": "account_change",
+    "gold_tone": "neutral",
+    "provenance": "synthetic_template",
+    "subject": "Add an admin to our workspace",
+    "body": "Hi support, Please add aarav.r@example.com as an admin on workspace WS-5173. They're taking over billing duties. Regards.",
+    "entities": [
+      "WS-5173",
+      "aarav.r@example.com"
+    ],
+    "gold_reply": "All set: aarav.r@example.com has been added as an admin on workspace WS-5173 with full billing permissions, and they'll receive an invite email to activate access. Let me know if any permission levels need adjusting."
+  },
+  {
+    "id": "syn_account__13_1",
+    "category": "account_change",
+    "gold_tone": "neutral",
+    "provenance": "synthetic_template",
+    "subject": "Add an admin to our workspace",
+    "body": "Team, Please add isha.r@example.com as an admin on workspace WS-4228. They're taking over billing duties. Awaiting your reply.",
+    "entities": [
+      "WS-4228",
+      "isha.r@example.com"
+    ],
+    "gold_reply": "All set: isha.r@example.com has been added as an admin on workspace WS-4228 with full billing permissions, and they'll receive an invite email to activate access. Let me know if any permission levels need adjusting."
+  },
+  {
+    "id": "syn_account__13_2",
+    "category": "account_change",
+    "gold_tone": "neutral",
+    "provenance": "synthetic_template",
+    "subject": "Add an admin to our workspace",
+    "body": "Hi support, Please add arjun.k@ourco.com as an admin on workspace WS-6143. They're taking over billing duties. Awaiting your reply.",
+    "entities": [
+      "WS-6143",
+      "arjun.k@ourco.com"
+    ],
+    "gold_reply": "All set: arjun.k@ourco.com has been added as an admin on workspace WS-6143 with full billing permissions, and they'll receive an invite email to activate access. Let me know if any permission levels need adjusting."
+  },
+  {
+    "id": "syn_account__13_3",
+    "category": "account_change",
+    "gold_tone": "neutral",
+    "provenance": "synthetic_template",
+    "subject": "Add an admin to our workspace",
+    "body": "Hi support, Please add isha.r@ourco.com as an admin on workspace WS-7691. They're taking over billing duties. Please advise.",
+    "entities": [
+      "WS-7691",
+      "isha.r@ourco.com"
+    ],
+    "gold_reply": "All set: isha.r@ourco.com has been added as an admin on workspace WS-7691 with full billing permissions, and they'll receive an invite email to activate access. Let me know if any permission levels need adjusting."
+  },
+  {
+    "id": "syn_account__13_4",
+    "category": "account_change",
+    "gold_tone": "neutral",
+    "provenance": "synthetic_template",
+    "subject": "Add an admin to our workspace",
+    "body": "Hi support, Please add vikram.r@mailbox.io as an admin on workspace WS-4143. They're taking over billing duties. Regards.",
+    "entities": [
+      "WS-4143",
+      "vikram.r@mailbox.io"
+    ],
+    "gold_reply": "All set: vikram.r@mailbox.io has been added as an admin on workspace WS-4143 with full billing permissions, and they'll receive an invite email to activate access. Let me know if any permission levels need adjusting."
+  },
+  {
+    "id": "syn_account__13_5",
+    "category": "account_change",
+    "gold_tone": "neutral",
+    "provenance": "synthetic_template",
+    "subject": "Add an admin to our workspace",
+    "body": "Hi team, Please add vikram.k@ourco.com as an admin on workspace WS-5930. They're taking over billing duties. Please advise.",
+    "entities": [
+      "WS-5930",
+      "vikram.k@ourco.com"
+    ],
+    "gold_reply": "All set: vikram.k@ourco.com has been added as an admin on workspace WS-5930 with full billing permissions, and they'll receive an invite email to activate access. Let me know if any permission levels need adjusting."
+  },
+  {
+    "id": "syn_account__13_6",
+    "category": "account_change",
+    "gold_tone": "neutral",
+    "provenance": "synthetic_template",
+    "subject": "Add an admin to our workspace",
+    "body": "Hello there, Please add nisha.m@corpmail.net as an admin on workspace WS-8043. They're taking over billing duties. Thanks in advance.",
+    "entities": [
+      "WS-8043",
+      "nisha.m@corpmail.net"
+    ],
+    "gold_reply": "All set: nisha.m@corpmail.net has been added as an admin on workspace WS-8043 with full billing permissions, and they'll receive an invite email to activate access. Let me know if any permission levels need adjusting."
+  },
+  {
+    "id": "syn_account__13_7",
+    "category": "account_change",
+    "gold_tone": "neutral",
+    "provenance": "synthetic_template",
+    "subject": "Add an admin to our workspace",
+    "body": "Team, Please add dev.r@mailbox.io as an admin on workspace WS-4501. They're taking over billing duties. Thanks.",
+    "entities": [
+      "WS-4501",
+      "dev.r@mailbox.io"
+    ],
+    "gold_reply": "All set: dev.r@mailbox.io has been added as an admin on workspace WS-4501 with full billing permissions, and they'll receive an invite email to activate access. Let me know if any permission levels need adjusting."
+  },
+  {
+    "id": "syn_shipping_14_0",
+    "category": "shipping",
+    "gold_tone": "apologetic",
+    "provenance": "synthetic_template",
+    "subject": "Where is my order?",
+    "body": "Team, Order #47196 was supposed to arrive 10 days ago and tracking hasn't updated since it left the depot. What's going on? Please sort this out.",
+    "entities": [
+      "#47196",
+      "10 days"
+    ],
+    "gold_reply": "I'm sorry order #47196 is now 10 days overdue with stale tracking, that's on us to fix. I've opened a priority trace with the carrier and, in parallel, prepared a replacement to ship express tomorrow if the trace doesn't locate your package by then. You'll have an update either way within 24 hours."
+  },
+  {
+    "id": "syn_shipping_14_1",
+    "category": "shipping",
+    "gold_tone": "apologetic",
+    "provenance": "synthetic_template",
+    "subject": "Where is my order?",
+    "body": "Hi, Order #91167 was supposed to arrive 7 days ago and tracking hasn't updated since it left the depot. What's going on? Please advise.",
+    "entities": [
+      "#91167",
+      "7 days"
+    ],
+    "gold_reply": "I'm sorry order #91167 is now 7 days overdue with stale tracking, that's on us to fix. I've opened a priority trace with the carrier and, in parallel, prepared a replacement to ship express tomorrow if the trace doesn't locate your package by then. You'll have an update either way within 24 hours."
+  },
+  {
+    "id": "syn_shipping_14_2",
+    "category": "shipping",
+    "gold_tone": "apologetic",
+    "provenance": "synthetic_template",
+    "subject": "Where is my order?",
+    "body": "Hello, Order #98184 was supposed to arrive 6 days ago and tracking hasn't updated since it left the depot. What's going on? Please advise.",
+    "entities": [
+      "#98184",
+      "6 days"
+    ],
+    "gold_reply": "I'm sorry order #98184 is now 6 days overdue with stale tracking, that's on us to fix. I've opened a priority trace with the carrier and, in parallel, prepared a replacement to ship express tomorrow if the trace doesn't locate your package by then. You'll have an update either way within 24 hours."
+  },
+  {
+    "id": "syn_shipping_14_3",
+    "category": "shipping",
+    "gold_tone": "apologetic",
+    "provenance": "synthetic_template",
+    "subject": "Where is my order?",
+    "body": "Hi, Order #29313 was supposed to arrive 2 days ago and tracking hasn't updated since it left the depot. What's going on? Please advise.",
+    "entities": [
+      "#29313",
+      "2 days"
+    ],
+    "gold_reply": "I'm sorry order #29313 is now 2 days overdue with stale tracking, that's on us to fix. I've opened a priority trace with the carrier and, in parallel, prepared a replacement to ship express tomorrow if the trace doesn't locate your package by then. You'll have an update either way within 24 hours."
+  },
+  {
+    "id": "syn_shipping_14_4",
+    "category": "shipping",
+    "gold_tone": "apologetic",
+    "provenance": "synthetic_template",
+    "subject": "Where is my order?",
+    "body": "Hi, Order #72277 was supposed to arrive 11 days ago and tracking hasn't updated since it left the depot. What's going on? Thanks in advance.",
+    "entities": [
+      "#72277",
+      "11 days"
+    ],
+    "gold_reply": "I'm sorry order #72277 is now 11 days overdue with stale tracking, that's on us to fix. I've opened a priority trace with the carrier and, in parallel, prepared a replacement to ship express tomorrow if the trace doesn't locate your package by then. You'll have an update either way within 24 hours."
+  },
+  {
+    "id": "syn_shipping_14_5",
+    "category": "shipping",
+    "gold_tone": "apologetic",
+    "provenance": "synthetic_template",
+    "subject": "Where is my order?",
+    "body": "Hi support, Order #64321 was supposed to arrive 12 days ago and tracking hasn't updated since it left the depot. What's going on? Please advise.",
+    "entities": [
+      "#64321",
+      "12 days"
+    ],
+    "gold_reply": "I'm sorry order #64321 is now 12 days overdue with stale tracking, that's on us to fix. I've opened a priority trace with the carrier and, in parallel, prepared a replacement to ship express tomorrow if the trace doesn't locate your package by then. You'll have an update either way within 24 hours."
+  },
+  {
+    "id": "syn_shipping_14_6",
+    "category": "shipping",
+    "gold_tone": "apologetic",
+    "provenance": "synthetic_template",
+    "subject": "Where is my order?",
+    "body": "Hello there, Order #60328 was supposed to arrive 9 days ago and tracking hasn't updated since it left the depot. What's going on? Please advise.",
+    "entities": [
+      "#60328",
+      "9 days"
+    ],
+    "gold_reply": "I'm sorry order #60328 is now 9 days overdue with stale tracking, that's on us to fix. I've opened a priority trace with the carrier and, in parallel, prepared a replacement to ship express tomorrow if the trace doesn't locate your package by then. You'll have an update either way within 24 hours."
+  },
+  {
+    "id": "syn_shipping_14_7",
+    "category": "shipping",
+    "gold_tone": "apologetic",
+    "provenance": "synthetic_template",
+    "subject": "Where is my order?",
+    "body": "Team, Order #29342 was supposed to arrive 12 days ago and tracking hasn't updated since it left the depot. What's going on? Thanks.",
+    "entities": [
+      "#29342",
+      "12 days"
+    ],
+    "gold_reply": "I'm sorry order #29342 is now 12 days overdue with stale tracking, that's on us to fix. I've opened a priority trace with the carrier and, in parallel, prepared a replacement to ship express tomorrow if the trace doesn't locate your package by then. You'll have an update either way within 24 hours."
+  },
+  {
+    "id": "refund_01_messy",
+    "category": "refund_request",
+    "subject": "Refund not received for order #48213",
+    "body": "hi i returned order #48213 three weeks ago tracking shows it reached your warehouse on the 2nd still no refund of $8999 on my card this is my second email about this",
+    "entities": [
+      "#48213",
+      "$89.99"
+    ],
+    "gold_tone": "apologetic",
+    "gold_reply": "I'm sorry for the delay and that you've had to chase this twice. I've confirmed order #48213 was received at our warehouse and have processed your $89.99 refund today; it should reach your card in 3-5 business days. I've also flagged your account so this doesn't recur.",
+    "provenance": "messy_variant"
+  },
+  {
+    "id": "refund_02_messy",
+    "category": "refund_request",
+    "subject": "Wrong size, want to return",
+    "body": "i ordered a medium jacket (order #55102) but received a small i'd like a refund of $12450 rather than an exchange what's the process?",
+    "entities": [
+      "#55102",
+      "$124.50"
+    ],
+    "gold_tone": "apologetic",
+    "gold_reply": "Sorry about the sizing mix-up on order #55102. I've emailed you a prepaid return label; once the small jacket is scanned by the carrier we'll issue your full $124.50 refund without waiting for warehouse receipt. No exchange needed since you prefer the refund.",
+    "provenance": "messy_variant"
+  },
+  {
+    "id": "refund_03_messy",
+    "category": "refund_request",
+    "subject": "Event cancelled, refund for 3 tickets",
+    "body": "the concert on march 14 was cancelled by the organizer i bought 3 tickets totaling $210 (confirmation tkt-9981) when do i get my money back?",
+    "entities": [
+      "TKT-9981",
+      "$210",
+      "March 14"
+    ],
+    "gold_tone": "informative",
+    "gold_reply": "Since the March 14 event was cancelled by the organizer, your refund is automatic, no action needed. The full $210 for the 3 tickets under confirmation TKT-9981 will be returned to your original payment method within 7-10 business days. You'll get an email the moment it's issued.",
+    "provenance": "messy_variant"
+  },
+  {
+    "id": "refund_04_messy",
+    "category": "refund_request",
+    "subject": "Partial refund promised, not received",
+    "body": "your agent priya promised me a 30% partial refund on order #61777 two weeks ago because the item arrived scratched nothing has arrived order total was $60",
+    "entities": [
+      "#61777",
+      "30%",
+      "$60"
+    ],
+    "gold_tone": "apologetic",
+    "gold_reply": "You're right, and I'm sorry the 30% partial refund Priya promised on order #61777 slipped through. I've issued the $18 (30% of $60) refund right now and you'll see it within 3-5 business days. Thanks for your patience on the scratched item.",
+    "provenance": "messy_variant"
+  },
+  {
+    "id": "billing_01_messy",
+    "category": "billing_issue",
+    "subject": "Charged twice this month",
+    "body": "i see two charges of $29 this month for my subscription (account janedoe@examplecom) i expected one please check and refund the duplicate",
+    "entities": [
+      "$29",
+      "jane.doe@example.com"
+    ],
+    "gold_tone": "apologetic",
+    "gold_reply": "Thanks for flagging this. I checked jane.doe@example.com and you were indeed charged $29 twice this month due to a processing error on our side. I've refunded the duplicate; it should appear on your statement within 5-7 business days. Apologies for the hassle.",
+    "provenance": "messy_variant"
+  },
+  {
+    "id": "billing_02_messy",
+    "category": "billing_issue",
+    "subject": "Why did my plan price go up?",
+    "body": "my invoice jumped from $49 to $64 this month with no notice account id 88231 did prices change or is this a mistake?",
+    "entities": [
+      "$49",
+      "$64",
+      "88231"
+    ],
+    "gold_tone": "informative",
+    "gold_reply": "Good question. Account 88231 moved from a promotional rate of $49 to the standard $64 rate when the 12-month promo period ended, which should have been flagged more clearly, and I apologize that it wasn't. If you'd like, I can apply a loyalty discount that brings you closer to your old rate; just say the word.",
+    "provenance": "messy_variant"
+  },
+  {
+    "id": "billing_03_messy",
+    "category": "billing_issue",
+    "subject": "Need invoice with GST number",
+    "body": "our finance team needs the january invoice reissued with our gst number 29abcde1234f1z5 on it account acme-corp",
+    "entities": [
+      "29ABCDE1234F1Z5",
+      "acme-corp",
+      "January"
+    ],
+    "gold_tone": "neutral",
+    "gold_reply": "Done. I've reissued the January invoice for the acme-corp account with GST number 29ABCDE1234F1Z5 included, and emailed it to your billing contact. Let me know if finance needs any other months updated the same way.",
+    "provenance": "messy_variant"
+  },
+  {
+    "id": "billing_04_messy",
+    "category": "billing_issue",
+    "subject": "Card declined but service cut off same day",
+    "body": "my card expired and payment failed fair enough but you cut access the same day we're mid-project account 77410 can i get a grace period to update the card?",
+    "entities": [
+      "77410"
+    ],
+    "gold_tone": "apologetic",
+    "gold_reply": "Sorry, cutting access the same day is harsher than it should be mid-project. I've restored access on account 77410 for a 7-day grace period so your team isn't blocked; just update the card from Billing Settings whenever you get a moment and everything continues uninterrupted.",
+    "provenance": "messy_variant"
+  }
+]
